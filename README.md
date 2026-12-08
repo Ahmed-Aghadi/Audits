@@ -4,7 +4,7 @@ Currently serving as a **Blockchain Security Researcher at Nethermind**, I have 
 
 I have audited a diverse range of decentralized systems and infrastructure across **Solidity, Rust, Cairo, Go, and TypeScript**, including **EVM in Cairo infrastructure (Kakarot)**, **Tokenized Real-World Assets (RWA & physical commodities) & Compliance Controls**, **Liquid Staking (LST/DVT) & Restaking Adapters**, **Hierarchical Naming Protocols (ENS) & bitmap RBAC**, **Appchains & Layer-3 Rollup Frameworks**, **Cross-chain AMMs, Bridges & Custody Protocols**, **Synchronous Cross-chain Execution**, **Stateless Execution & Weiroll VMs**, **Concentrated Liquidity AMMs**, **L1 Validator Migration & Consensus Frameworks**, **Multi-Chain Admin & Temporal Workflow Backends**, **SocialFi**, **AI-integrated GameFi**, **Capital-efficient Stablecoins**, **Privacy-preserving identity protocols (ZK/OPRF)**, **Vault infrastructure (ERC4626/UUPS)**, **Incentivized Action Markets**, **Distributed off-chain nodes**, **MEV-boost & OP Stack sidecars**, and **Automated DCA/yield strategies** within the Ethereum, Starknet, Solana, and other L1/L2 ecosystems.
 
-Beyond audits, I write **technical security articles**, including an article on **preventing second preimage attacks in Merkle proof verification**, and develop **open-source tools**, including **acom (Agents Orchestrator)**.
+Beyond audits, I write **technical security articles**, including an article on [preventing second preimage attacks in Merkle proof verification](https://www.nethermind.io/blog/preventing-the-second-preimage-attack-in-merkle-proof-verification). I also created [acom (Agents Orchestrator)](https://github.com/Ahmed-Aghadi/acom), an **open-source tool for agent orchestration**.
 
 # Private Audit ( Nethermind )
 
